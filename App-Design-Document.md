@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+The goal of the app is to educate and expose users to a world of music. 
 
 #### Audience
-[who is this app targeting?]
+It is targeted towards a relatively large audience, ranging anywhere from students studying the culture and history of a specific region to adults looking to gain a better understanding of different parts of the world.
 
 #### Experience
-[how will your users interact with this app?]
+When a user clicks on a location on the map, the app will play music from that specific country. If the user likes a particular song, they can save it and listen to it whenever they want. 
 
 [Back to top ^](#)
 
@@ -35,21 +35,21 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+There are two screens: the main screen is an interactive map and the other screen is a list of saved songs. 
 
 #### External services
-* [list which APIs or external services will your app use?]
+I will probably be using the Spotify API to access different playlists from around the world. If the spotify API doesn't work out, then I'll have to resort to another music database. 
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
 * View Controllers
-  * [list all view controllers you will need]
+  2 view controllers. One for the map and the music that will play and one for the saved songs. 
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+ I will need some sort of login, either a Spotify login or a Google login. 
 
 [Back to top ^](#)
 
@@ -60,24 +60,24 @@
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+I want to create the map and play music when a user clicks on a location. 
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+I want to work on the saving songs part of the app and have it completed by the end of the week. 
 
 #### Week 3
-* [goals for the week]
+Continue to enhance the map/playing music from the map and saving songs. 
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+Working on the UI and making the app easy to use. 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+Making the app look good and finding icons/images to use.
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+Working on my pitch and user testing my app to limit any problems the app may have. 
 
 [Back to top ^](#)
